@@ -1,0 +1,4 @@
+db = connect("finalassignment");
+db.dropDatabase();
+db.users.insertOne({ id: "rschraml", name: "Rudi Schraml", avatarURL: "images/plus.png", following: [] });
+db.posts.insertOne({ userId: "rschraml", time: new Date(), text: "Welcome to the Generic Social Media App!" });
